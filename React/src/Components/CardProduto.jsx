@@ -1,4 +1,4 @@
-import React from "react";
+import "/src/CSS/cardproduto.css";
 
 function CardProduto() {
   return (
@@ -9,8 +9,10 @@ function CardProduto() {
         alt=""
       />
       <h3 className="card-title">Produtos Selecionados</h3>
-      <span>R$ 199.90</span>
-      <button className="card-button">comprar</button>
+      <div className="card-details">
+        <span className="card-price">R$ 199.90</span>
+        <button className="card-button">comprar</button>
+      </div>
     </div>
   );
 }
