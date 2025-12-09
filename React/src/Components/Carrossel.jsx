@@ -4,7 +4,7 @@ function Carrossel() {
   return (
     <div className="carrossel-container">
       <img
-        src="https://media.istockphoto.com/id/927879364/pt/foto/hands-child-holding-young-plants-on-the-back-soil-in-the-nature-park-of-growth-of-plant-for.jpg?s=612x612&w=0&k=20&c=P8rticYHUybld0nZua7kZ_0gQoR00STpXtM-S5HMSJc="
+        src="https://media.istockphoto.com/id/513373486/pt/foto/bela-c%C3%A9u-com-nuvem-branca-de-fundo.jpg?s=612x612&w=0&k=20&c=Wxiy25L4ji9HiySYHE6kxPenym-NjGxoFdgJ-i44WSw="
         className="carrossel-image"
         alt=""
       />

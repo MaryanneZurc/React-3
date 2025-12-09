@@ -1,8 +1,10 @@
 .carrossel-container {
   margin: 20px 0;
+  border-radius: 5px;
 }
 .carrossel-image {
   width: 100%;
-  height: 200px;
+  height: 350px;
   object-fit: cover;
+  border-radius: 5px;
 }

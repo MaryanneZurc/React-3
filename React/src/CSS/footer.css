@@ -1,0 +1,12 @@
+.footer-style {
+  background-color: #26a8b4;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+.footer-text-main {
+  margin: 5px;
+  font-size: 1rem;
+}
